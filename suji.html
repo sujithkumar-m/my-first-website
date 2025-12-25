@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My First Web Project</title>
+
+    <style>
+      body {
+        background: linear-gradient(to right, #74ebd5, #9face6);
+        font-family: Arial;
+        text-align: center;
+        padding-top: 60px;
+      }
+
+      .card {
+        background: white;
+        width: 350px;
+        margin: auto;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+      }
+      h1 {
+        color: #333;
+      }
+
+      button {
+        margin-top: 15px;
+        padding: 10px 20px;
+        border: none;
+        background: #6c63ff;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #4b42d4;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="card">
+      <h1 id="title">Welcome Sujith 👋</h1>
+      <p>This webpage uses HTML, CSS and JavaScript.</p>
+
+      <button onclick="changeMessage()">Click Me</button>
+      <button onclick="changeColor()">Change Color</button>
+    </div>
+
+    <script>
+      function changeMessage() {
+        document.getElementById("title").innerHTML =
+          "You are now a Web Developer 😎";
+      }
+
+      function changeColor() {
+        document.body.style.background =
+          "linear-gradient(to right, #ffecd2, #fcb69f)";
+      }
+    </script>
+  </body>
+</html>
